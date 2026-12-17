@@ -1,219 +1,224 @@
 # ✈️ International Airlines Analysis & Dashboard
 
-### Transforming Airline Data into Meaningful Business Insights
+### End-to-End Data Analytics Project | Excel • Python • SQL • Power BI
 
-An end-to-end Data Analytics project focused on exploring international airline operations, flight performance, passenger bookings, customer information, and payment trends using SQL, Python, and interactive data visualization.
+An end-to-end Data Analytics project focused on analyzing international airline operations, customer bookings, flight performance, and payment trends using Excel, Python, SQL, and Power BI.
 
-The project demonstrates how structured data analysis can help uncover business patterns, monitor key performance indicators (KPIs), and support data-driven decision-making in the aviation industry.
+The project transforms fictional airline datasets into meaningful business insights through data cleaning, exploratory data analysis, SQL queries, KPI tracking, and interactive dashboards.
 
 ---
 
 ## 📌 Project Overview
 
-The **International Airlines Analysis & Dashboard** project focuses on analyzing a simulated international airline database containing information about airlines, airports, flights, flight operations, passengers, bookings, and payments.
+The **International Airlines Analysis & Dashboard** project explores a simulated international airline database covering the period **2024–2026**.
 
-The objective is to perform end-to-end data analysis, starting from raw data exploration and cleaning to SQL-based business analysis and dashboard development.
+The objective is to analyze airline operations, understand customer booking behavior, evaluate flight performance, and identify trends in payment transactions.
 
-Through this project, I aimed to understand how airline businesses can use data to evaluate operational performance, analyze customer booking behavior, identify revenue patterns, and generate meaningful business insights.
+The project follows a complete data analytics workflow, starting from raw data preparation and cleaning to SQL-based analysis and interactive Power BI dashboard development.
 
-**Important:** This project uses entirely fictional, AI-generated data for learning and analytical purposes. No real airline databases, confidential business information, or proprietary company records were used or disclosed.
+**Key Highlights:**
+- 7 interconnected datasets covering different airline business operations.
+- 38K+ customer records and 76K+ flight records.
+- Data analysis covering the 2024–2026 period.
+- SQL-based business problem-solving.
+- Interactive Power BI dashboard development.
 
 ---
 
 ## 🎯 Project Objectives
 
-- Analyze international airline operations and flight activities.
-- Understand passenger booking patterns and customer distribution.
-- Explore airline and airport performance.
+- Analyze airline operations and flight performance.
+- Understand customer demographics and booking patterns.
+- Evaluate airline and airport activities.
 - Analyze flight statuses and operational trends.
-- Examine payment transactions and revenue-related patterns.
-- Perform data cleaning and transformation to improve data quality.
-- Write SQL queries to solve business-oriented analytical questions.
-- Develop visualizations and dashboards to communicate insights.
-- Demonstrate an end-to-end data analytics workflow.
+- Explore payment transactions and revenue patterns.
+- Develop business KPIs for performance monitoring.
+- Create interactive dashboards for data-driven decision-making.
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| SQL | Data querying, joins, aggregations, and business analysis |
-| Python | Data exploration, cleaning, and preprocessing |
-| Pandas | Data manipulation and transformation |
-| NumPy | Numerical operations |
-| Jupyter Notebook | Interactive analysis and experimentation |
-| Power BI / Visualization Tools | Data visualization and dashboard development |
+| Excel | Data cleaning, validation, and exploration |
+| Python | Data preprocessing and exploratory analysis |
+| Pandas & NumPy | Data manipulation and transformation |
+| SQL | Data querying and business analysis |
+| MySQL | Database management and SQL execution |
+| Power BI | Interactive dashboards and visualizations |
 | Git & GitHub | Version control and project documentation |
-| AI Tools | Assistance in generating fictional datasets |
+| AI Tools | Assistance with fictional dataset generation |
 
 ---
 
 ## 📂 Dataset Overview
 
-The project uses a fictional international airline database consisting of multiple interconnected datasets.
-
-### Main Tables
+The project uses **7 interconnected fictional datasets** representing different aspects of international airline operations.
 
 | Dataset | Description |
 |---|---|
 | Airlines | Airline information and identification |
 | Airports | Airport details and geographical information |
-| Customers | Passenger demographics and customer information |
-| Flights | Flight schedules, routes, and related details |
+| Customers | Passenger demographics and nationality |
+| Flights | Flight schedules, routes, and details |
 | Bookings | Passenger booking and ticket information |
-| Flight Operations | Operational flight information and status |
-| Payments | Payment transactions and financial information |
+| Flight Operations | Flight operational information and status |
+| Payments | Customer payment transactions |
 
-### Data Preparation
+### Dataset Highlights
 
-The project includes both raw and cleaned datasets.
-
-Data preparation activities include:
-
-- Understanding dataset structures and relationships.
-- Identifying and handling missing values.
-- Removing duplicate records where necessary.
-- Standardizing data formats.
-- Correcting data types.
-- Preparing structured datasets for SQL analysis and visualization.
+- **38K+** Customer Records
+- **76K+** Flight Records
+- **7** Interconnected Datasets
+- **2024–2026** Data Coverage
 
 ---
 
-## 🔍 Project Workflow
+## 🔄 Project Workflow
 
-The project follows an end-to-end data analytics workflow:
+### 1. Data Collection & Exploration
+- Generated fictional international airline datasets with AI assistance.
+- Explored dataset structures and relationships.
+- Identified important business variables and KPIs.
 
-**1. Data Generation & Collection**
-- Created fictional airline-related datasets with AI assistance.
-- Structured multiple datasets to represent an interconnected airline database.
-- Ensured that no real airline or confidential company data was involved.
+### 2. Data Cleaning & Preprocessing
+- Cleaned datasets using Excel and Python (Pandas).
+- Handled missing values and duplicate records.
+- Identified and corrected data inconsistencies.
+- Performed data validation and type conversions.
+- Prepared structured datasets for analysis.
 
-**2. Data Cleaning & Preprocessing**
-- Explored raw datasets using Python.
-- Identified missing values and inconsistencies.
-- Cleaned and transformed datasets.
-- Prepared structured data for further analysis.
+### 3. SQL Analysis
+- Imported cleaned datasets into MySQL.
+- Established relationships between multiple tables.
+- Used JOINs to combine interconnected datasets.
+- Applied GROUP BY, aggregate functions, subqueries, and filtering.
+- Solved business-oriented analytical questions.
 
-**3. SQL Analysis**
-- Explored relationships between multiple tables.
-- Used SQL joins to combine related datasets.
-- Applied aggregate functions and filtering conditions.
-- Developed queries to answer business-oriented questions.
-- Analyzed customer, booking, flight, airline, and payment information.
+### 4. Power BI Dashboard Development
+- Connected cleaned datasets to Power BI.
+- Created interactive KPI cards and visualizations.
+- Developed charts to analyze airline and flight performance.
+- Added filters for interactive data exploration.
+- Presented business insights through dashboards.
 
-**4. Data Visualization & Dashboard**
-- Converted analytical findings into visual representations.
-- Presented important metrics and trends through dashboards.
-- Focused on making business information easier to understand.
-
-**5. Business Insights**
-- Interpreted analytical results.
-- Identified patterns in airline operations and customer bookings.
-- Used data to understand potential business opportunities and operational trends.
+### 5. Business Insights
+- Evaluated airline and airport performance.
+- Analyzed customer demographics and booking behavior.
+- Explored flight operational patterns.
+- Examined payment trends and business metrics.
 
 ---
 
-## 📊 Business Areas Covered
+## 📊 Power BI Dashboard Preview
 
-The analysis focuses on several important areas of airline business operations:
+The Power BI dashboard provides an interactive overview of international airline operations, customer bookings, flight performance, and payment trends.
+
+### Dashboard Overview
+
+![International Airlines Dashboard](Visualization/Dashboard_Preview.png)
+
+---
+
+## 📈 Key Business Areas & KPIs
+
+The analysis focuses on the following business areas:
 
 ### 1. Airline Analysis
+- Total airlines.
 - Airline-wise flight distribution.
-- Comparison of airline activities.
-- Understanding airline operational patterns.
+- Airline performance comparison.
 
 ### 2. Airport Analysis
-- Airport-wise flight activities.
-- Airport distribution and connectivity.
-- Understanding airport-level operational patterns.
+- Total airports.
+- Airport-wise flight distribution.
+- Airport connectivity patterns.
 
 ### 3. Customer Analysis
-- Customer demographics.
-- Passenger distribution by nationality.
-- Understanding customer booking behavior.
+- Total customers.
+- Customer distribution by nationality.
+- Passenger demographics.
 
 ### 4. Flight Analysis
+- Total flights.
 - Flight status distribution.
 - Flight route analysis.
-- Flight scheduling and operational patterns.
+- Operational performance.
 
 ### 5. Booking Analysis
-- Booking distribution.
-- Ticket-related analysis.
-- Customer booking patterns.
+- Total bookings.
+- Booking distribution and trends.
+- Ticket price analysis.
 
 ### 6. Payment Analysis
-- Payment transaction analysis.
+- Total transactions.
 - Payment method distribution.
-- Revenue-related trends.
+- Payment status and revenue-related analysis.
 
 ---
 
 ## 💡 Key Learnings
 
-Working on this project helped me strengthen my practical understanding of:
+Through this project, I strengthened my practical understanding of:
 
 - End-to-end data analytics workflows.
-- Data cleaning and preprocessing using Python.
-- SQL queries and multi-table relationships.
-- Business-oriented data analysis.
-- Data visualization and dashboard development.
-- Understanding business problems through data.
-- Converting raw datasets into meaningful analytical information.
+- Data cleaning and preprocessing using Excel and Python.
+- SQL queries and multi-table database relationships.
+- Exploratory Data Analysis (EDA).
+- KPI development and business performance analysis.
+- Interactive dashboard development using Power BI.
+- Converting raw data into meaningful business insights.
 
 ---
 
-## 🤖 Data Generation & AI Transparency
+## 🤖 AI Usage & Project Ownership
 
-**A note on data authenticity and project ownership:**
+**A note on project development and data authenticity:**
 
-This project was independently conceptualized and developed by me as part of my learning and practical exploration of Data Analytics.
+This project was independently conceptualized and developed by me as part of my practical learning journey in Data Analytics.
 
-To maintain data privacy and avoid exposing any real airline company's confidential or proprietary information, I used AI assistance specifically for generating fictional datasets.
+AI assistance was used specifically for generating fictional datasets to simulate an international airline database.
 
-A few important clarifications:
+To maintain data privacy and avoid exposing confidential business information:
 
-- All airline, airport, customer, flight, booking, and payment records used in this project are fictional.
-- No confidential or proprietary airline data was accessed or disclosed.
-- AI assistance was used for synthetic data generation only.
-- Project ideation, analytical approach, data cleaning, SQL analysis, project workflow, and dashboard development were carried out by me.
+- All airline, airport, customer, flight, booking, and payment records are fictional.
+- No real airline databases or proprietary company information were used.
+- AI assistance was limited to synthetic data generation.
+- Project ideation, analytical approach, data cleaning, SQL analysis, visualization, and dashboard development were carried out by me.
 
-The purpose of using synthetic data was to create a realistic analytical environment while maintaining data privacy and enabling practical learning.
+The objective was to create a realistic analytical environment while maintaining data privacy and demonstrating practical data analytics skills.
 
 ---
 
 ## 🚀 Future Improvements
 
-Some potential enhancements for this project include:
-
-- Adding advanced airline performance KPIs.
-- Developing deeper customer segmentation analysis.
-- Introducing flight demand forecasting.
-- Building predictive models for flight delays.
-- Enhancing dashboard interactivity.
-- Developing automated analytical reporting.
+- Implement flight delay prediction using Machine Learning.
+- Develop customer segmentation models.
+- Introduce flight demand forecasting.
+- Add advanced airline performance KPIs.
+- Automate analytical reporting.
+- Enhance dashboard interactivity and business insights.
 
 ---
 
 ## 👨‍💻 Author
 
-**Shivam Arya**
+### Shivam Arya
 
 B.Tech Electrical Engineering | Delhi Technological University (DTU)
 
 Aspiring Data Analyst | Business Analyst | AI Enthusiast
 
-**Technical Interests:**
-SQL | Python | Excel | Power BI | Data Analytics | Business Intelligence
+**Technical Skills:** Python | SQL | Excel | Power BI | Data Analytics | Business Intelligence
 
-- GitHub: [shivamarya-67531](https://github.com/shivamarya-67531)
-- Project Repository: [International Airlines Analysis & Dashboard](https://github.com/shivamarya-67531/International-Airlines-Analysis-Dashboard)
+- **GitHub:** https://github.com/shivamarya-67531
+- **Project Repository:** https://github.com/shivamarya-67531/International-Airlines-Analysis-Dashboard
 
 ---
 
 ### ⭐ Support
 
-If you find this project useful or interesting, consider giving the repository a star!
+If you find this project useful or interesting, consider giving this repository a ⭐ Star!
 
-*Built with curiosity, analytical thinking, and a passion for turning data into insights.*
+*Built with curiosity, analytical thinking, and a passion for turning data into meaningful business insights.*
