@@ -1,0 +1,1 @@
+CREATE DATABASE international_airlines;
