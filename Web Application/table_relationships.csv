@@ -1,8 +1,0 @@
-﻿file_name,primary_key,description
-customers.csv,customer_id,Customer master data; one row per customer.
-bookings.csv,booking_id,One row per booking; customer_id and flight_number link to master tables.
-airlines.csv,airline_code,Airline lookup table.
-airports.csv,airport_code,Airport lookup table; location descriptions.
-flights.csv,flight_number,Flight details; airline_code and airport codes are foreign keys.
-payments.csv,booking_id,One payment/fare record per booking; booking_id links to bookings.
-flight_operations.csv,booking_id,Scheduled departure/arrival and operational status per booking.

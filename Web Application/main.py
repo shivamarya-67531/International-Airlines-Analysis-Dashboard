@@ -62,7 +62,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 if submit:
-    df = pd.read_csv(file)
+    df = pd.read_csv("clean_flight_operations.csv")
 
     col1, col2 = st.columns(2)
 
