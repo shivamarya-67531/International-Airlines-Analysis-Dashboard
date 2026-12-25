@@ -1,6 +1,5 @@
 import streamlit as st
 import pandas as pd
-import matplotlib.pyplot as plt
 
 # Side Bar
 st.sidebar.image("https://www.aviationbusinessme.com/cloud/2021/07/26/Indira-Gandhi-International-Airport.jpg", width=200)
